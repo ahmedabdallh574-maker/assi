@@ -1,0 +1,189 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #f4f6f9;
+  padding: 14px;
+}
+
+.container,
+.header,
+.contact {
+  max-width: 900px;
+  margin: 0 auto 20px;
+}
+
+/* ===== Header ===== */
+.header {
+  background: #1b4b7e;
+  color: white;
+  text-align: center;
+  padding: 36px 20px;
+  border-radius: 14px;
+}
+
+.header__title {
+  color: #bcd6f2;
+  margin: 8px 0 20px;
+}
+
+.nav__link,
+.contact__link {
+  display: inline-block;
+  color: white;
+  text-decoration: none;
+  font-size: 12px;
+  padding: 6px 14px;
+  margin: 0 4px 6px;
+  border: 1px solid #8fb0d6;
+  border-radius: 20px;
+}
+
+/* ===== Sections ===== */
+.section {
+  background: white;
+  border-radius: 14px;
+  padding: 22px;
+  margin-bottom: 20px;
+}
+
+.section__title {
+  color: #1b4b7e;
+  font-size: 18px;
+  padding-bottom: 10px;
+  margin-bottom: 20px;
+  border-bottom: 1px solid #e3edf8;
+}
+
+.section__intro,
+.about__details,
+.skill__desc,
+.job__date,
+.job__desc {
+  font-size: 12px;
+  color: #4a5260;
+}
+
+/* ===== About ===== */
+.about {
+  overflow: hidden;
+}
+
+.about__photo {
+  float: left;
+  width: 110px;
+  height: 110px;
+  border-radius: 50%;
+  margin-right: 20px;
+  object-fit: cover;
+}
+
+.about__text {
+  padding-top: 15px;
+}
+
+.about__intro {
+  font-size: 13px;
+  margin-bottom: 10px;
+}
+
+.about__intro strong {
+  color: #0d5ba8;
+}
+
+.btn {
+  display: inline-block;
+  margin-top: 12px;
+  background: #0d5ba8;
+  color: white;
+  text-decoration: none;
+  font-size: 12px;
+  padding: 10px 16px;
+  border-radius: 6px;
+}
+
+/* ===== Skills ===== */
+.section__intro {
+  margin-bottom: 16px;
+}
+
+.skill {
+  display: inline-block;
+  vertical-align: top;
+  width: 21%;
+  margin-right: 2%;
+  background: #f3f8fe;
+  border: 1px solid #e3edf8;
+  border-radius: 10px;
+  padding: 14px;
+}
+
+.skill__name {
+  color: #0d5ba8;
+  font-size: 13px;
+  margin-bottom: 12px;
+}
+
+/* ===== Experience ===== */
+.job {
+  background: #f7f9fc;
+  border-left: 4px solid #0d5ba8;
+  border-radius: 10px;
+  padding: 16px;
+  margin-bottom: 16px;
+}
+
+.job__top {
+  overflow: hidden;
+  margin-bottom: 12px;
+}
+
+.job__logo {
+  float: left;
+  width: 56px;
+  height: 56px;
+  margin-right: 16px;
+  background: white;
+  border-radius: 8px;
+}
+
+.job__role {
+  font-size: 13px;
+  margin-bottom: 8px;
+}
+
+.job__company {
+  color: #0d5ba8;
+  font-size: 12px;
+  font-weight: bold;
+  margin-bottom: 8px;
+}
+
+/* ===== Contact ===== */
+.contact {
+  background: #1b4b7e;
+  color: white;
+  padding: 22px;
+  border-radius: 14px;
+}
+
+.contact__title {
+  font-size: 18px;
+  padding-bottom: 10px;
+  margin-bottom: 14px;
+  border-bottom: 1px solid #5f84ad;
+}
+
+.contact__intro {
+  font-size: 12px;
+  margin-bottom: 14px;
+}
+
+.contact__link {
+  border-radius: 6px;
+  margin-left: 0;
+}
